@@ -1,0 +1,70 @@
+body{
+    text-align: center;
+    padding: 150px;
+    
+    
+    
+}
+
+.main{
+    display: block;
+    margin: 0 auto;
+    width: 500px;
+    height: 600px;
+    background-color: rgb(22, 155, 155);
+    border: 4px solid rgb(158, 226, 226) ;
+    border-radius: 20px 90px;
+    box-shadow: 5px 5px 60px 2px rgb(0, 48, 48) ;
+}
+
+.title{
+    font-size: 50px;
+    letter-spacing: 15px;
+}
+
+.titleTwo{
+    font-size: 35px;
+    margin-top: 15px;
+    letter-spacing: 5px;
+}
+
+.title, .number1, .number2, .results{
+color: #fff;
+}
+
+.number1, .number2, .results {
+    font-size: 25px;
+    
+}
+
+.number1, .number2, .addButton {
+    font-weight: 700;
+    
+}
+
+.numberOneCoverOne, .numberTwoCoverThree, .addButton, .results{
+margin-top: 30px;
+margin-bottom: 10px;
+}
+
+.numberOneInput, .numberTwoInput{
+    padding: 16px;
+    border-radius: 20px;
+    width: 375px;
+}
+
+.numberOneInput, .numberTwoInput, .addButton{
+    border: none;
+    
+}
+
+.addButton{
+padding: 25px 35px;
+font-size: 20px;
+border-radius: 35px;
+}
+
+.addButton:hover{
+    background-color: rgb(158, 226, 226) ;
+    transition-delay: 10ms;
+}

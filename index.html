@@ -3,26 +3,43 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/scr/style.css" />
     <title>Calculator Extension</title>
   </head>
   <body>
-    <main>
-      <h1>
+    <main class="main">
+      <h1 class="title">
         Pop-Up
-        <div>Calculator</div>
+        <div class="titleTwo">Calculator</div>
       </h1>
-      <form id="form">
-        <div id="num1">
-          <label for="number1">Number One</label>
-          <input type="number" name="number1" id="number1" />
+      <form id="form" class="form">
+        <div class="numberOneCoverOne">
+          <label for="number1" class="number1">Number One</label>
         </div>
-        <div id="">
-          <label for="number2">Number Two</label>
-          <input type="number" name="number2" id="number2" />
+        <div class="numberOneCoverTwo">
+          <input
+            type="number"
+            name="number1"
+            id="number1"
+            class="numberOneInput"
+          />
         </div>
-        <button id="add-btn">Add Numbers</button>
+
+        <div class="numberTwoCoverThree">
+          <label for="number2" class="number2">Number Two</label>
+        </div>
+        <div class="numberTwoCoverfour">
+          <input
+            type="number"
+            name="number2"
+            id="number2"
+            class="numberTwoInput"
+          />
+        </div>
+
+        <button id="add-btn" class="addButton">Add Numbers</button>
       </form>
-      <h2 id="result">0 + 0 = 0</h2>
+      <h2 id="result" class="results">0 + 0 = 0</h2>
     </main>
   </body>
 </html>
